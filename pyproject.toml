@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-calendar-plugin-ics"
+version = "0.1.0a1"
+description = "Calendar addresses (ICS, webcal) for ovos-PHAL-plugin-calendar: the school's, the sports club's, the bin collection, the holidays - read only, kept for when the network is away"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "calendar", "ics", "icalendar", "webcal", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Scheduling",
+]
+dependencies = [
+    "ovos-PHAL-plugin-calendar>=0.1.0a1",
+    "icalendar>=5",
+    "recurring-ical-events>=2",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-calendar-plugin-ics"
+Issues = "https://github.com/emkay-voice/ovos-calendar-plugin-ics/issues"
+Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-calendar/blob/main/SPEC.md"
+
+[project.entry-points."opm.calendar"]
+ics = "ovos_calendar_plugin_ics:IcsSource"
+
+[tool.setuptools]
+packages = ["ovos_calendar_plugin_ics"]
