@@ -31,6 +31,7 @@ test = ["pytest"]
 Homepage = "https://github.com/emkay-voice/ovos-calendar-plugin-ics"
 Issues = "https://github.com/emkay-voice/ovos-calendar-plugin-ics/issues"
 Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-calendar/blob/main/SPEC.md"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-calendar-plugin-ics/main/icon.png"
 
 [project.entry-points."opm.calendar"]
 ics = "ovos_calendar_plugin_ics:IcsSource"

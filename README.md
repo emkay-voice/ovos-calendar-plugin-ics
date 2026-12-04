@@ -1,4 +1,4 @@
-# ovos-calendar-plugin-ics
+# <img src='icon.png' card_color='#5C6BC0' width='50' height='50' style='vertical-align:bottom'/> ovos-calendar-plugin-ics
 
 Calendar addresses for [ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-PHAL-plugin-calendar):
 the school's calendar, the sports club's, the bin collection, the holidays –
