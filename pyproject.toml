@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-calendar-plugin-ics"
-version = "0.1.0"
+version = "0.1.1"
 description = "Calendar addresses (ICS, webcal) for ovos-PHAL-plugin-calendar: the school's, the sports club's, the bin collection, the holidays - read only, kept for when the network is away"
 readme = "README.md"
 license = {text = "Apache-2.0"}
