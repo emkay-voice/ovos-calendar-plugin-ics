@@ -11,25 +11,51 @@ moved occurrences are the address's own.
 pip install ovos-calendar-plugin-ics
 ```
 
-In the manager's settings (or on the control panel):
-
-```json
-"sources": {
-  "ics": {
-    "calendars": [
-      {"title": "Skolen", "url": "webcal://example.org/school.ics", "person": "Emil"},
-      {"title": "Helligdage", "url": "https://example.org/holidays.ics"}
-    ],
-    "refresh": 60
-  }
-}
-```
-
-`refresh` is minutes between fetches. `person` makes it that person's calendar
+Add the addresses on the control panel, or in a file, below. `person` makes it that person's calendar
 ("what does Emil have tomorrow?").
 
 Made for [Emkay](https://github.com/emkay-voice/emkay), meant for any
 OpenVoiceOS.
+
+## Without the control panel
+
+The settings are in `~/.config/mycroft/mycroft.conf`, under `PHAL` → `ovos-PHAL-plugin-calendar` → `sources` → `ics`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `calendars` | `[]` | The addresses: each with its `url` and `title`, and a `person` if it is somebody's |
+| `refresh` | `60` | Minutes between fetches |
+| `enabled` | `true` | The source itself. `false` turns it off |
+
+For example, the school's calendar and the holidays:
+
+```json
+{
+  "PHAL": {
+    "ovos-PHAL-plugin-calendar": {
+      "sources": {
+        "ics": {
+          "calendars": [
+            {
+              "title": "Skolen",
+              "url": "webcal://example.org/school.ics",
+              "person": "Emil"
+            },
+            {
+              "title": "Helligdage",
+              "url": "https://example.org/holidays.ics"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
+```
+
+If `mycroft.conf` already has a `PHAL` part, put this inside it. Restart OpenVoiceOS afterwards.
+
+What the control panel sets goes over what is in the file.
 
 ## Questions and ideas
 
